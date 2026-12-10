@@ -1,4 +1,5 @@
 import "./style.css";
+import { initAnimations } from "./animations";
 import { renderLayout } from "./components/layout";
 import { renderHome } from "./pages/home";
 import { renderAbout } from "./pages/about";
@@ -65,6 +66,7 @@ function render(): void {
   });
 
   window.scrollTo({ top: 0 });
+  initAnimations();
 }
 
 window.addEventListener("hashchange", render);
